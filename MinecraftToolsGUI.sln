@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MinecraftToolsGUI", "MinecraftToolsGUI.vcxproj", "{3994CC1B-7158-43E0-A9DB-0DAFCB83C3B7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3994CC1B-7158-43E0-A9DB-0DAFCB83C3B7}.Debug|x64.ActiveCfg = Debug|x64
+		{3994CC1B-7158-43E0-A9DB-0DAFCB83C3B7}.Debug|x64.Build.0 = Debug|x64
+		{3994CC1B-7158-43E0-A9DB-0DAFCB83C3B7}.Release|x64.ActiveCfg = Release|x64
+		{3994CC1B-7158-43E0-A9DB-0DAFCB83C3B7}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11E96884-0F11-497B-894C-8B0C926B3CB3}
+	EndGlobalSection
+EndGlobal
